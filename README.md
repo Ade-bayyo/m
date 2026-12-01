@@ -57,13 +57,7 @@ The design uses elegant colors, clear layouts, and attractive images from the pr
 
 A dedicated Plants page was also added so visitors can browse different flowers and plants, search for specific items, and view animated product cards in a responsive layout.
 
-### Project Preview Images
 
-![Hero section](images/under%20nav%20bar%20image.jpg)
-
-![Fresh flowers](images/fresh%20flowers.jpg)
-
-![Gift options](images/cakes%20and%20cupcakes.jpg)
 
 ## How to Install from GitHub
 
